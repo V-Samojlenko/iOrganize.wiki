@@ -8,18 +8,18 @@
 - create node
 - delete node
 
-## Phase 2 (deploymend)
+## Phase 3 (deploymend)
 - add dockerfiles
 
-## Phase 3 (backend refactoring)
+## Phase 4 (backend refactoring)
 - split db from service layer
 - add db caching
 
-## Phase 4 (I hate CSS)
+## Phase 5 (I hate CSS)
 - basic layout with groups (just as list)
 - drag and drop
 
-## Phase 5 (rebrush CSS/JS)
+## Phase 6 (rebrush CSS/JS)
 - make another-trello-clone great again
 
 
