@@ -1,7 +1,12 @@
 ## Phase 1 (simple system)
 - HTML hello world
-- database integration
-- first create node (just a simple table)
+- base bean model
+- db integration (hsql)
+- CRUD Service
+
+## Phase 2 (basic GUI)
+- create node
+- delete node
 
 ## Phase 2 (deploymend)
 - add dockerfiles
@@ -14,7 +19,7 @@
 - basic layout with groups (just as list)
 - drag and drop
 
-## Phase 5 (I hate CSS so much, i cloud die!)
+## Phase 5 (rebrush CSS/JS)
 - make another-trello-clone great again
 
 
