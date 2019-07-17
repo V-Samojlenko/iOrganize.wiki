@@ -1,10 +1,10 @@
-## Phase 1 (simple system)
+## Phase 1 (simple system) 15-21.07.2019
 - HTML hello world
 - base bean model
 - db integration (hsql)
 - CRUD Service
 
-## Phase 2 (basic GUI)
+## Phase 2 (basic GUI) 22-28.07.2019
 - create node
 - delete node
 
