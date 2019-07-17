@@ -1,5 +1,5 @@
 ## Phase 1 (simple system) 15-21.07.2019
-- HTML hello world
+- HTML hello world (/)
 - base bean model
 - db integration (hsql)
 - CRUD Service
