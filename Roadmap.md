@@ -1,12 +1,16 @@
 ## Phase 1 (simple system) 15-21.07.2019
 - HTML hello world (/)
 - base bean model (/)
-- db integration (hsql)
-- CRUD Service
+- db integration (hsql) (/)
+- Get board (/)
 
-## Phase 2 (basic GUI) 22-28.07.2019
-- create node
+## Phase 2 (basic GUI) 22-03.08.2019
+- drag and drop (/)
+- create node (/)
 - delete node
+- create group
+- update group title
+
 
 ## Phase 3 (deploymend)
 - add dockerfiles
@@ -17,7 +21,7 @@
 
 ## Phase 5 (I hate CSS)
 - basic layout with groups (just as list)
-- drag and drop
+
 
 ## Phase 6 (rebrush CSS/JS)
 - make another-trello-clone great again
