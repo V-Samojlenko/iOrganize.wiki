@@ -7,7 +7,7 @@
 ## Phase 2 (basic GUI) 22-03.08.2019
 - drag and drop (/)
 - create node (/)
-- delete node
+- delete node (/)
 - create group
 - update group title
 
