@@ -8,7 +8,7 @@
 - drag and drop (/)
 - create node (/)
 - delete node (/)
-- create group
+- create group (/)
 - update group title
 
 
