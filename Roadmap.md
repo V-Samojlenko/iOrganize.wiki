@@ -5,7 +5,7 @@
 - Get board (/)
 
 ## Phase 2 (basic GUI) 22-03.08.2019
-- drag and drop (/)
+- drag and drop groups (/)
 - create node (/)
 - delete node (/)
 - create group (/)
