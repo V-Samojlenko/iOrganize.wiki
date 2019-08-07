@@ -9,11 +9,12 @@
 - create node (/)
 - delete node (/)
 - create group (/)
-- update group title
+- update group title (/)
 
 
-## Phase 3 (deploymend)
-- add dockerfiles
+## Phase 3 (Testing) 03-10.08.2019
+- test coverage 
+
 
 ## Phase 4 (backend refactoring)
 - split db from service layer
@@ -28,6 +29,7 @@
 
 
 ## Phase X (cool things)
+- add dockerfiles
 - add gRPC communication between service and db layer 
 - make 2 docker images (frontend/service & db layer)
 
